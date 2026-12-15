@@ -13,7 +13,7 @@
   --line:       rgba(25, 21, 18, 0.16);
   --line-soft:  rgba(25, 21, 18, 0.08);
 
-  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --serif: "EB Garamond", Georgia, "Times New Roman", serif;
   --sans:  "Inter", system-ui, -apple-system, sans-serif;
 
   --ease: cubic-bezier(0.19, 1, 0.22, 1);
