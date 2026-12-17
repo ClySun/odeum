@@ -731,6 +731,20 @@ body.is-leaving { background: var(--ink); transition: background 0.5s ease; }
 .signup__sub { color: rgba(241,236,226,0.72); max-width: 54ch; font-size: clamp(1rem, 1.3vw, 1.12rem); line-height: 1.55; }
 .signup__sub em { font-style: italic; color: #d8b877; }
 
+/* Substack mailing-list CTA (shown when no test games are open) */
+.substack { max-width: 1100px; margin: 0 auto; }
+.substack__btn {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  font-family: var(--sans); font-size: 0.8rem; letter-spacing: 0.16em; text-transform: uppercase;
+  padding: 0.95rem 1.9rem; border-radius: 100px; text-decoration: none;
+  background: var(--paper); color: var(--ink); border: 1px solid var(--paper);
+  transition: background 0.3s var(--ease), color 0.3s var(--ease), border-color 0.3s var(--ease);
+}
+.substack__btn:hover { background: var(--wine); border-color: var(--wine); color: var(--paper); }
+.substack__arrow { transition: transform 0.3s var(--ease); }
+.substack__btn:hover .substack__arrow { transform: translateX(4px); }
+.substack__note { margin: 1.1rem 0 0; color: rgba(241,236,226,0.5); font-size: 0.85rem; letter-spacing: 0.02em; }
+
 .sessions { max-width: 1100px; margin: 0 auto; }
 .sessions__block + .sessions__block { margin-top: clamp(2.6rem, 7vh, 4.5rem); }
 .sessions__group { font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(241,236,226,0.58); margin: 0 0 1.3rem; }
